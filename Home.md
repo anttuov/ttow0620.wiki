@@ -11,3 +11,8 @@ Week 36:
 
 Week 37:
 1. [Exercise: Do something nice with dialogs/menus and notifications](https://github.com/anttuov/ttow0620/tree/master/37) 
+
+Week 38:
+1. [Exercise: Load images from internet](https://github.com/anttuov/ttow0620/tree/master/38-1)
+1. [Exercise: Play mp3 files from device](https://github.com/anttuov/ttow0620/tree/master/38-2)
+1. [Exercise: Get familiar with Picasso and Glide libraries and do a small demo which uses one of them.](https://github.com/anttuov/ttow0620/tree/master/38-3)
